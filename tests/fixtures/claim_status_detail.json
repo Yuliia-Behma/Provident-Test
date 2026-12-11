@@ -1,0 +1,66 @@
+{
+  "links": {
+    "self": {
+      "href": "https://api.availity.com/demo/v1/redacted"
+    }
+  },
+  "id": "123",
+  "customerId": "1194",
+  "controlNumber": "36777",
+  "userId": "aka63360388886",
+  "status": "Complete",
+  "statusCode": "4",
+  "createdDate": "2015-06-25T17:26:19.000+0000",
+  "updatedDate": "2015-06-25T17:26:19.000+0000",
+  "expirationDate": "2015-06-26T17:26:19.000+0000",
+  "payer": {
+    "id": "BCBSF",
+    "name": "FLORIDA BLUE"
+  },
+  "submitter": {
+    "lastName": "SUBMITLAST",
+    "firstName": "SUBMITFIRST",
+    "id": "H8747"
+  },
+  "providers": [
+    {
+      "lastName": "PRVLAST",
+      "firstName": "PRVFIRST",
+      "npi": "1619978434"
+    }
+  ],
+  "subscriber": {
+    "lastName": "FIXTURELAST",
+    "memberId": "FIXTURE-MEMBER-1"
+  },
+  "patient": {
+    "lastName": "FIXTURELAST",
+    "birthDate": "1970-01-01",
+    "gender": "Female",
+    "genderCode": "F",
+    "accountNumber": "FIXTURE-ACCOUNT",
+    "subscriberRelationship": "Self",
+    "subscriberRelationshipCode": "18"
+  },
+  "claimStatuses": [
+    {
+      "traceId": "36777",
+      "fromDate": "2014-07-26",
+      "toDate": "2014-07-26",
+      "statusDetails": [
+        {
+          "category": "Acknowledgement/ForwardedThe Claim/Encounter has been forwarded to another entity",
+          "categoryCode": "A0",
+          "status": "Business Application Currently Not Available",
+          "statusCode": "484",
+          "effectiveDate": "2015-06-25",
+          "claimAmount": "0",
+          "claimAmountUnits": "USD",
+          "paymentAmount": "0",
+          "paymentAmountUnits": "USD"
+        }
+      ]
+    }
+  ],
+  "claimCount": "1"
+}
